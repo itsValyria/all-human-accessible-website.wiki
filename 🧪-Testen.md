@@ -36,3 +36,11 @@ Een andere optie is om een nog donkerdere kleur groen te kiezen, die aan de AAA 
 
 <img width="592" alt="image" src="https://github.com/itsValyria/all-human-accessible-website/assets/76444716/10f9d90f-9af3-4a1c-ba87-eab3936cc9ee">
 
+# 📅 18-10-2023 | A11y Color Contast Check
+
+Ik heb samen met de checklist die je [hier](https://www.a11yproject.com/checklist/) kan vinden, mijn the-client-website gecheckt.
+
+![image](https://github.com/itsValyria/all-human-accessible-website/assets/76444716/6fe8e318-5ecc-4c2d-9e23-6af4f5d52643)
+
+
+
