@@ -2,11 +2,11 @@
 
 Vandaag hebben wij een talk gehad over kleurgebruik en kleurcontrast. Ik ga hierbij de huisstijl van de Hallen analyseren. Daarbij gebruik ik [deze](https://www.tpgi.com/color-contrast-checker/) tool voor Windows & Mac.
 
-### De Huisstijl
+## De Huisstijl
 
 ![image](https://github.com/itsValyria/all-human-accessible-website/assets/76444716/2f485eea-c2b9-46ad-ab97-0f4aa486cb53)
 
-### De kleurtesten
+## De kleurtesten
 
 De hallen maakt best veel gebruik van een groen op wit -- echter faalt dit op alle vlakken de test. Een oplossing zou zijn de groen donkerder te maken.
 
@@ -28,7 +28,7 @@ Eigenlijk slaagt dus enkel het groen op het wit niet; wat de hallen best veel ge
 
 <img width="1761" alt="image" src="https://github.com/itsValyria/all-human-accessible-website/assets/76444716/8925e280-48d1-404f-87db-3248d040ef4c">
 
-### De oplossing!
+## De oplossing!
 
 Een oplossing zou kunnen zijn om voor de groen die de Hallen gebruikt, een iets donkerdere groen te gebruiken, zoals hieronder weergegeven. De groen zal dan voor text groter dan ```24px``` gebruikt kunnen worden.
 
