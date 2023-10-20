@@ -40,7 +40,11 @@ Een andere optie is om een nog donkerdere kleur groen te kiezen, die aan de AAA 
 
 Ik heb samen met de checklist die je [hier](https://www.a11yproject.com/checklist/) kan vinden, mijn the-client-website gecheckt.
 
-![image](https://github.com/itsValyria/all-human-accessible-website/assets/76444716/6fe8e318-5ecc-4c2d-9e23-6af4f5d52643)
+De groene elementen zijn geslaagd, en de grijze elementen zijn niet aanwezig in mijn website. (tot dusver!)
+
+De kleurcontrasten zijn in het kopje hierboven allemaal uitgelegd! :)
+
+![image](https://github.com/itsValyria/all-human-accessible-website/assets/76444716/0646fa02-46e5-49db-ac78-77452b0c8541)
 
 
 
