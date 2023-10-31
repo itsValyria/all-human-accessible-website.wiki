@@ -34,6 +34,9 @@ De groene kleur laat zien dat je met je muis aanwezig bent op de link. Als een g
 vs.
 ![image](https://github.com/itsValyria/all-human-accessible-website/assets/76444716/1faa8911-4b01-4a6a-b349-3561d523302c)
 
+Ook is er een link aanwezig in de tekst, die een andere kleur heeft en onderlijnd is zodat deze opvalt. De kleur is echter nog steeds donker zodat deze goed te zien is.
+
+![image](https://github.com/itsValyria/all-human-accessible-website/assets/76444716/c4ca270f-8c5f-4189-b67a-23304efdb1bf)
 
 
 
