@@ -1,5 +1,8 @@
 ![Sprint_3_-_Poster_Visual](https://github.com/itsValyria/all-human-accessible-website/assets/76444716/aed86d5c-f5b1-469f-a97a-cbb96ae6f5fc)
 
+
+# 🧭 Navigation
+
 ## 🏠 Home
 
 > [📦 Inhoud](https://github.com/itsValyria/all-human-accessible-website/wiki/%F0%9F%93%A6-Inhoud)
