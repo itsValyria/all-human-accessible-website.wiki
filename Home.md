@@ -7,7 +7,7 @@
 > [🧐 Analyseren](https://github.com/itsValyria/all-human-accessible-website/wiki/%F0%9F%A7%90-Analyseren) <br>
 > [✍🏻 Ontwerpen](https://github.com/itsValyria/all-human-accessible-website/wiki/%E2%9C%8D%F0%9F%8F%BB-Ontwerpen) <br>
 > [🏗️ Bouwen](https://github.com/itsValyria/all-human-accessible-website/wiki/%F0%9F%8F%97%EF%B8%8F-Bouwen) <br>
-> [🔨 Integreren](https://github.com/itsValyria/the-client-website/wiki/%F0%9F%94%A8-Integreren) <br>
+> [🔨 Integreren](https://github.com/itsValyria/the-client-website/wiki/%F0%9F%94%A8-Integreren)
 > [🧪 Testen](https://github.com/itsValyria/all-human-accessible-website/wiki/%F0%9F%A7%AA-Testen) <br>
 > [💕 Toegankelijkheid](https://github.com/itsValyria/all-human-accessible-website/wiki/%F0%9F%92%95-Toegankelijkheidstest)
 
