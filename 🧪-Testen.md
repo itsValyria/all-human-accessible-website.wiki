@@ -47,4 +47,3 @@ De kleurcontrasten zijn in het kopje hierboven allemaal uitgelegd! :)
 ![image](https://github.com/itsValyria/all-human-accessible-website/assets/76444716/0646fa02-46e5-49db-ac78-77452b0c8541)
 
 
-
